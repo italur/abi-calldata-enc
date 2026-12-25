@@ -6,4 +6,6 @@ Small TypeScript CLI that builds Ethereum function calldata from a JSON ABI and 
 node --experimental-strip-types src/cli.ts erc20.json transfer --args 0xabc,100
 ```
 
+Pipe one JSON array per line with `--jsonl` to encode a batch.
+
 Run the tests with `npm test`.
